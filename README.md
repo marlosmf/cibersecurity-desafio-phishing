@@ -20,4 +20,9 @@
 
 ### Resutados
 
+- Página do Instagram idêntica a original.
+
+- Log de capturas
+
+
 
