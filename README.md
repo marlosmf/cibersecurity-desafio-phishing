@@ -23,7 +23,7 @@
 
 ### Resutados
 
-- Página inicial do Facebook idêntica a original.
+- Página inicial do GMail idêntica a original.
 
 - Log de capturas
 
