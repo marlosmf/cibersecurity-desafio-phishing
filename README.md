@@ -1,4 +1,4 @@
-# Phishing para captura de senhas do Instagram
+# Phishing para captura de senhas do Facebook
 
 ### Ferramentas utilizadas
 
@@ -17,11 +17,11 @@
 - Escolher o vetor de ataque: ``` Web Site Attack Vectors ```
 - Selecionar o método de ataque: ```Credential Harvester Attack Method ```
 - Escolher o método de ataque: ``` Site Cloner ```
-- Abrir a URL em um navegador da VM Windows: http://www.instagram.com
+- Abrir a URL em um navegador da VM Windows: http://www.facebook.com
 
 ### Resutados
 
-- Página do Instagram idêntica a original.
+- Página inicial do Facebook idêntica a original.
 
 - Log de capturas
 
