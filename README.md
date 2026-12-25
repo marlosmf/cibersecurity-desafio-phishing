@@ -1,10 +1,12 @@
-# Phishing para captura de senhas do Facebook
+# Phishing para captura de senhas do GMail
+
+É possível que sejam encontradas dificuldades para clonar algumas páginas. Neste caso, o projeto engloba a criação de um pishing do GMail.
 
 ### Ferramentas utilizadas
 
 - VM rodando Kali Linux
 - setoolkit
-- VM rodando Windows 11
+- VM rodando Windows 10
 
 ### Configurando o Phishing no Kali Linux
 
@@ -17,7 +19,7 @@
 - Escolher o vetor de ataque: ``` Web Site Attack Vectors ```
 - Selecionar o método de ataque: ```Credential Harvester Attack Method ```
 - Escolher o método de ataque: ``` Site Cloner ```
-- Digitar o endereço completo: http://www.facebook.com
+- Digitar o endereço completo: http://www.gmail.com
 
 ### Resutados
 
