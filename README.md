@@ -11,6 +11,7 @@
 - Alterar o adaptador de rede da VM Kali Linux para o modo "Bridge"
 - Logar com permissões de root: ``` sudo su ```
 - Executar a ferramenta setoolkit: ``` setoolkit ```
+- Concordar com os termos de serviço: ``` y ```
 - Selecionar o tipo de ataque: ``` Social-Engineering Attacks ```
 - Escolher o vetor de ataque: ``` Web Site Attack Vectors ```
 - Selecionar o método de ataque: ```Credential Harvester Attack Method ```
