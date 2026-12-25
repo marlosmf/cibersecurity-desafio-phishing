@@ -4,9 +4,11 @@
 
 - Kali Linux
 - setoolkit
+- VM rodando Windows 11
 
 ### Configurando o Phishing no Kali Linux
 
+- Alterar o adaptador de rede da VM Kali Linux para o modo "Bridge"
 - Acesso root: ``` sudo su ```
 - Iniciando o setoolkit: ``` setoolkit ```
 - Tipo de ataque: ``` Social-Engineering Attacks ```
