@@ -2,7 +2,7 @@
 
 ### Ferramentas utilizadas
 
-- Kali Linux
+- VM rodando Kali Linux
 - setoolkit
 - VM rodando Windows 11
 
