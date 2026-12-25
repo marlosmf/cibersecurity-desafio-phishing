@@ -9,14 +9,14 @@
 ### Configurando o Phishing no Kali Linux
 
 - Alterar o adaptador de rede da VM Kali Linux para o modo "Bridge"
-- Acesso root: ``` sudo su ```
-- Iniciando o setoolkit: ``` setoolkit ```
-- Tipo de ataque: ``` Social-Engineering Attacks ```
-- Vetor de ataque: ``` Web Site Attack Vectors ```
-- Método de ataque: ```Credential Harvester Attack Method ```
-- Método de ataque: ``` Site Cloner ```
-- Obtendo o endereço da máquina: ``` ifconfig ```
-- URL para clone: http://www.instagram.com
+- Logar com permissões de root: ``` sudo su ```
+- Executar a ferramenta setoolkit: ``` setoolkit ```
+- Selecionar o tipo de ataque: ``` Social-Engineering Attacks ```
+- Escolher o vetor de ataque: ``` Web Site Attack Vectors ```
+- Selecionar o método de ataque: ```Credential Harvester Attack Method ```
+- Escolher o método de ataque: ``` Site Cloner ```
+- Obter o endereço da máquina: ``` ifconfig ```
+- Abrir a URL em um navegador da VM Windows: http://www.instagram.com
 
 ### Resutados
 
